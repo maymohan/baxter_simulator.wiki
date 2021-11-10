@@ -28,6 +28,12 @@ wstool init .
 wstool merge https://raw.githubusercontent.com/maymohan/baxter_simulator/master/baxter_simulator.rosinstall
 wstool update
 ```
+- Change to the root folder of your ros workspace and build
+```
+cd ~/ros_ws
+catkin_make
+catkin_make install
+```
 - Use baxter.sh - it has a special hook for sim:
 ```
 cp src/baxter/baxter.sh .
