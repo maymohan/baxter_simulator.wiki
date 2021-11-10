@@ -56,3 +56,5 @@ By default the robot would be in disabled state. To enable, run the enable_robot
 ```
 rosrun baxter_tools enable_robot.py -e
 ```
+
+[Refer to this page for detailed testing and troubleshooting help.](https://sdk.rethinkrobotics.com/wiki/Simulator_Installation)
